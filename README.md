@@ -6,7 +6,9 @@ An educational Streamlit application that demonstrates breast-tumor classificati
 
 ## Demo
 
-[![App Demo](https://github.com/user-attachments/assets/9cc20583-a3d5-4186-81c8-c2f411f3576f)
+[Open the live Streamlit app](https://breast-cancer-detection-ml-dl-theqp9nrnvfwcvetnjohds.streamlit.app/)
+
+<video src="https://github.com/user-attachments/assets/9cc20583-a3d5-4186-81c8-c2f411f3576f" controls width="100%"></video>
 
 ## What the app does
 
