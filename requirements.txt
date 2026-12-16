@@ -1,0 +1,8 @@
+streamlit
+numpy
+pandas
+matplotlib
+scikit-learn==1.6.1
+xgboost==3.4.1
+joblib
+tensorflow-cpu==2.21.0
