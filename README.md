@@ -4,6 +4,10 @@ An educational Streamlit application that demonstrates breast-tumor classificati
 
 > **Important:** This project is for education and demonstration only. It is not a medical device and must not be used to diagnose cancer, guide treatment, or replace advice from a qualified healthcare professional. A model's displayed probability is not a patient's clinical risk.
 
+## Demo
+
+[![App Demo](https://github.com/user-attachments/assets/9cc20583-a3d5-4186-81c8-c2f411f3576f)
+
 ## What the app does
 
 The app loads pre-trained models and presents three tabs:
